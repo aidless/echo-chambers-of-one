@@ -5,7 +5,8 @@
 
 numpy>=1.24; python_version < "3.12"  # analysis_skeleton.py:38
 numpy>=2.5.5; python_version >= "3.12"  # analysis_skeleton.py:38
-pandas>=2.0  # analysis_skeleton.py:39
+pandas>=2.0; python_version < "3.11"  # analysis_skeleton.py:39
+pandas>=3.1.2; python_version >= "3.11"  # analysis_skeleton.py:39
 scipy  # analysis_skeleton.py:41
 scikit-learn  # analysis_skeleton.py:42
 statsmodels  # analysis_skeleton.py:40
