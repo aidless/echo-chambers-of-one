@@ -13,7 +13,7 @@ zeros on the other contrasts in that file. A second design plants all zeros.
   has absolute coefficient <= 0.01, and at most 3 of 20 seeds flag
 
 Floats are compared with the committed artifact in checks/artifacts/.
-Requires the pinned stack in requirements.txt and CPython 3.12, because
+Requires the pinned stack in checks/requirements-recovery.txt and CPython 3.12, because
 MixedLM results are not compared across versions.
 """
 

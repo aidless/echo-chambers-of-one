@@ -12,10 +12,10 @@ Author: the protocol text names no person. Maintenance path: GitHub `@aidless` (
 
 ## Run
 
-Python 3.12 and the pins in `requirements.txt` (the recovery numbers are not compared across versions):
+Python 3.12 and the pins in `checks/requirements-recovery.txt` (the recovery numbers are not compared across versions):
 
 ```bash
-python3 -m pip install -r requirements.txt
+python3 -m pip install -r checks/requirements-recovery.txt
 make check
 ```
 

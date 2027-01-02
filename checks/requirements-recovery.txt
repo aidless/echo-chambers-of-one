@@ -1,0 +1,15 @@
+# Pinned to the versions that produced checks/artifacts/parameter_recovery.json.
+# `make check` refuses other versions rather than compare MixedLM floats across stacks.
+# Python: CPython 3.12.
+
+numpy==2.2.6
+pandas==2.2.3
+scipy==1.15.3
+scikit-learn==1.6.1
+statsmodels==0.14.5
+
+# Optional, not imported by `make check`:
+# anthropic
+# openai>=1.0
+# osfclient
+# ruptures
